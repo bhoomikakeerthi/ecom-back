@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "- User authentication and authorization(JWT) - Admin dashboard for managing products, orders, users and to show statistics - Payemnt Gateway - Mail Service - Forgot Password & Reset Password - Product listing and search - Product details and reviews - Cart management - Order history",
+  "keywords": [],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-validator": "^6.14.2",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^6.10.4",
+    "nodemailer": "^6.9.1",
+    "nodemon": "^2.0.20",
+    "razorpay": "^2.8.4"
+  }
+}
